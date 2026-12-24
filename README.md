@@ -66,6 +66,10 @@ The following features are required for the first launch:
 5. Basic Course Creation
 6. Access Study Materials
 
+### MVP Objective
+
+To launch a basic online learning platform
+for students and instructors.
 ## 5. Release Roadmap with Milestones
 
 | Milestone | Description |
